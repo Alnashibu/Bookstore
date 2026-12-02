@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Books | Book Haven</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #F8F3E9;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .book-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .book-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(75, 48, 37, 0.12);
+        }
+
+    </style>
+
+</head>
+
+
+<body class="text-[#4B3025]">
+
+
+    <!-- NAVBAR -->
+
+    <nav class="bg-white shadow-sm">
+
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+            <!-- Logo -->
+            <a href="index.html" class="text-2xl font-bold font-serif">
+                Book<span class="text-[#B58A60]">Haven.</span>
+            </a>
+
+
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+
+                <a href="index.html" class="hover:text-[#B58A60]">
+                    Home
+                </a>
+
+                <a href="about.html" class="hover:text-[#B58A60]">
+                    About
+                </a>
+
+                <a href="books.html" class="text-[#B58A60]">
+                    Books
+                </a>
+
+                <a href="contact.html" class="hover:text-[#B58A60]">
+                    Contact
+                </a>
+
+                <a href="#collection"
+                    class="bg-[#4B3025] text-white px-5 py-3 rounded-full hover:bg-[#B58A60] transition">
+                    View Collection
+                </a>
+
+            </div>
+
+
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn" class="md:hidden text-2xl"
+                aria-label="Toggle navigation">
+                ☰
+            </button>
+
+        </div>
+
+
+        <!-- Mobile Navigation -->
+        <div id="mobileMenu"
+            class="hidden md:hidden bg-white px-6 pb-5 space-y-4">
+
+            <a href="index.html" class="block">Home</a>
+
+            <a href="about.html" class="block">About</a>
+
+            <a href="books.html" class="block text-[#B58A60]">Books</a>
+
+            <a href="contact.html" class="block">Contact</a>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- heading -->
+
+    <section class="bg-[#4B3025] text-white py-20 px-6 text-center">
+
+        <p class="text-[#D9B99B] uppercase tracking-[3px] text-sm mb-4">
+            Find Your Next Favourite
+        </p>
+
+        <h1 class="text-4xl md:text-6xl font-bold mb-5">
+            Explore Our Books
+        </h1>
+
+        <p class="text-gray-300 max-w-2xl mx-auto leading-8">
+            From exciting adventures to inspiring life lessons,
+            discover a collection of books waiting to be explored.
+        </p>
+
+    </section>
+
+
+
+    <!-- FEATURED BOOKS -->
+
+    <section class="py-20 px-6 bg-white">
+
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-14">
+
+                <p class="text-[#B58A60] uppercase tracking-[3px] text-sm mb-3">
+                    Reader's Favourites
+                </p>
+
+                <h2 class="text-4xl font-bold mb-4">
+                    Featured Books
+                     </h2>
+
+                <p class="text-gray-500">
+                    Some popular picks that deserve a place on your shelf.
+                </p>
+
+            </div>
+
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+
+                <!-- Featured Book 1 -->
+
+                <div class="book-card bg-[#F8F3E9] p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/b5/ff/e1/b5ffe1538b9f38ea64ed4d2d11c30ecd.jpg"
+                        alt="You've Reached Sam book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        You've Reached Sam
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Dustin Thao
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹599
+                    </p>
+
+                </div>
+
+
+                <!-- Featured Book 2 -->
+
+                <div class="book-card bg-[#F8F3E9] p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/1200x/ee/3a/87/ee3a87273ce3e654832f16876c5c9c40.jpg"
+                        alt="The Great Gatsby book cover"
+                        class="w-full h-64 object-contain rounded-lg">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        Immortal
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Sue Lynn Tan
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹299
+                    </p>
+
+                </div>
+
+
+                <!-- Featured Book 3 -->
+
+                <div class="book-card bg-[#F8F3E9] p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/1200x/69/41/1b/69411b256194f2ae4be0e830e26403a8.jpg"
+                        alt="Angel Of Death book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        Angel Of Death
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        J.T.Turner
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹375
+                    </p>
+
+                </div>
+
+
+                <!-- Featured Book 4 -->
+
+                <div class="book-card bg-[#F8F3E9] p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/a2/73/27/a273272de522954c49da2fab2e90a710.jpg"
+                        alt="Man's Search For Meaning book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">Man's Search For Meaning</h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Viktore Frankl
+                          </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹400
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- BOOK COLLECTION -->
+
+    <!-- Fantasy Section  -->
+
+    <section id="collection" class="py-20 px-6">
+
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-14">
+
+                <p class="text-[#B58A60] uppercase tracking-[3px] text-sm mb-3">
+                    Our Library
+                </p>
+
+                <h2 class="text-4xl font-bold mb-4">
+                    Fantasy & Sci-Fi
+                </h2>
+
+                <p class="text-gray-500">
+                    Step into boundless worlds where ancient magic meets futuristic technology.
+                </p>
+
+            </div>
+
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+
+                <!-- Book 1 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/1200x/c1/f1/72/c1f17278cb027d1f99096a38d3a5ed7e.jpg"
+                        alt="The Midnight Dance  book cover"
+                        class="w-full h-64 object-contain rounded-lg">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        The Midnight Dance 
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Nikki Katz
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹399
+                    </p>
+
+                </div>
+
+
+                <!-- Book 2 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/1200x/ee/3a/87/ee3a87273ce3e654832f16876c5c9c40.jpg"
+                        alt="Immortal book cover"
+                        class="w-full h-64 object-contain rounded-lg">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        Immortal
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Sue Lynn Tan
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹299
+                    </p>
+
+                </div>
+
+
+                <!-- Book 3 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/1200x/09/cc/1c/09cc1c09c835e773ba213f93e4d68c7f.jpg"
+                        alt="The Mirror of Infinite Endings book cover"
+                        class="w-full h-64 object-contain rounded-lg">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        The Mirror of Infinite Endings
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Stephany Garber
+                    </p>
+ <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹699
+                    </p>
+
+                </div>
+
+
+                <!-- Book 4 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/9a/0f/9c/9a0f9c3a34e23a762277244487dbd0c3.jpg"
+                        alt="A Girl Made Of Time book cover"
+                        class="w-full h-64 object-contain rounded-lg">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        A Girl Made Of Time
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Tiffany Chu
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹799
+                    </p>
+
+                </div>
+
+
+                <!-- Book 5 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/1200x/38/be/b4/38beb4ef07f4b73a843eb480bcf827f0.jpg"
+                        alt="Daughter of the Moon Goddess  book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        Daughter of the Moon Goddess 
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Sue Lynn Tan
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹750
+                    </p>
+
+                </div>
+
+
+                <!-- Book 6 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/aa/b5/91/aab591a4662a62675ef3f09cef5a0c10.jpg"
+                        alt="A Brief History of Time book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        The Stardust Grail
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Yume Kitasei 
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹520
+                    </p>
+
+                </div>
+
+
+                <!-- Book 7 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/ad/78/cc/ad78cc3fe64be6f3026e44b7994fc7df.jpg"
+                        alt="Across Dark Seas book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        Across Dark Seas
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Clare Sager
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹630
+                        </p>
+
+                </div>
+
+
+                <!-- Book 8 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/46/1c/07/461c0764a45cea2673d6994f62e84a05.jpg"
+                        alt="A Court of thorns and Roses book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        A Court of thorns and Roses
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Sarah J. Mass
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹799
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Romance section  -->
+
+        <section id="collection" class="py-20 px-6">
+
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-14">
+
+                <h2 class="text-4xl font-bold mb-4">
+                    Romance
+                </h2>
+
+                <p class="text-gray-500">
+                    Lose yourself in heartfelt stories of love, passion, and unforgettable connections.
+                </p>
+
+            </div>
+
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+
+                <!-- Book 1 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/91/a3/03/91a30344a24638d954a94eb460b82397.jpg"
+                        alt="The Love Hypothesis book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">The Love Hypothesis </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Ali Hazelwood
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹499
+                    </p>
+
+                </div>
+
+
+                <!-- Book 2 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/1b/c0/a2/1bc0a288df47618bca5d28b26e32b41f.jpg"
+                        alt="King Of Wrath book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">King Of War</h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Sun Tzu
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹250
+                    </p>
+
+                </div>
+
+
+                <!-- Book 3 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/16/85/12/168512d12996120063da11ce0d193a62.jpg"
+                        alt="Pride And Prejudice book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">Pride And Prejudice</h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Jane Austin
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹550
+                    </p>
+
+                </div>
+
+
+                <!-- Book 4 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/c7/b4/d5/c7b4d5adce5c4c460f71848617248f45.jpg"
+                        alt="Wuthering Heights book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">Wuthering Heights</h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Emily Brontë
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹799
+                    </p>
+
+                </div>
+
+
+                <!-- Book 5 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/236x/a7/0a/a1/a70aa1e7ae35c27018605943c24ef5a4.jpg"
+                        alt="The Seven Husbands Of Evelyn Hugo book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        The Seven Husbands Of Evelyn Hugo
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Taylor Jenkkins Reid
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹450
+                    </p>
+
+                </div>
+
+
+                <!-- Book 6 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/9e/a5/40/9ea54015c53c85426ef081c11334e47e.jpg"
+                        alt="Red White And Royal Blue book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        Red White And Royal Blue
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Casey McQuiston
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹420
+                    </p>
+
+                </div>
+
+
+                <!-- Book 7 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/b5/ff/e1/b5ffe1538b9f38ea64ed4d2d11c30ecd.jpg"
+                        alt="You've Reached Sam book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        You've Reached Sam
+                         </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Dustin Thao
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹599
+                    </p>
+
+                </div>
+
+
+                <!-- Book 8 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/07/0f/cc/070fcc2a906a0c0057f80d263d13626d.jpg"
+                        alt="Shatter Me book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        Shatter Me
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Tahereh Mafi
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹499
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Mystery section  -->
+         <section id="collection" class="py-20 px-6">
+
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-14">
+
+                <h2 class="text-4xl font-bold mb-4">
+                    Mystery, Thriller & Suspense
+                </h2>
+
+                <p class="text-gray-500">
+                    Unravel gripping secrets and pulse-pounding twists that will keep you guessing until the very last page.
+                </p>
+
+            </div>
+
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+
+                <!-- Book 1 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/236x/3b/9f/06/3b9f0664deb2ca14be72a285aa5782f8.jpg"
+                        alt="Verity book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">Verity</h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Hoover Colleen
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹499
+                    </p>
+
+                </div>
+
+
+                <!-- Book 2 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/a9/e3/ba/a9e3ba5152186d2a74e670c23759d676.jpg"
+                        alt="The Housemaid's Secret book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">The Housemaid's Secret
+
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Freida McFadden
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹490
+                    </p>
+
+                </div>
+
+
+                <!-- Book 3 -->
+                 <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/46/b6/5a/46b65aec207ef0ae441a5f5eeea65447.jpg"
+                        alt="The Silent Patient book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">The Silent Patient</h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Alex Michaelides 
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹350
+                    </p>
+
+                </div>
+
+
+                <!-- Book 4 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/d5/f5/a3/d5f5a3f27a380c79d49ce09119e9c7f4.jpg"
+                        alt="The Unbecoming of Mara Dyer book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">The Unbecoming of Mara Dyer</h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Michelle Hodkin
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹399
+                    </p>
+
+                </div>
+
+
+                <!-- Book 5 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/1200x/1e/ce/71/1ece71f45c1055336314964f14f7ee32.jpg"
+                        alt="A Good Girl's Guide to Murder book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        A Good Girl's Guide to Murder
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Holly Jackson
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹450
+                    </p>
+
+                </div>
+
+
+                <!-- Book 6 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/71/f1/17/71f117755ecfe02259e9e0c886ce2fa5.jpg"
+                        alt="Then She Was Gone book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        Then She Was Gone
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Lisa Jewell
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹420
+                    </p>
+
+                </div>
+
+
+                <!-- Book 7 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img src="https://i.pinimg.com/1200x/27/1e/84/271e841527315ea829305691cda65c4a.jpg"
+                        alt="The Shining book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        The Shining
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Stephen King
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹500
+                    </p>
+
+                </div>
+
+
+                <!-- Book 8 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/1200x/69/41/1b/69411b256194f2ae4be0e830e26403a8.jpg"
+                        alt="Angel Of Death book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        Angel Of Death
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        J.T.Turner
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹375
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Non Fiction Section  -->
+
+        <section id="collection" class="py-20 px-6">
+
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-14">
+
+                <h2 class="text-4xl font-bold mb-4">
+                    Non-Fiction
+                </h2>
+
+                <p class="text-gray-500">
+                    Discover true stories, real-world insights, and fascinating facts that inform and inspire.
+                </p>
+
+            </div>
+
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+
+                <!-- Book 1 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://covers.openlibrary.org/b/isbn/9780143127741-L.jpg"
+                        alt="Sapiens book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">Sapiens</h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Yuval Noah Harari
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹499
+                    </p>
+
+                </div>
+
+
+                <!-- Book 2 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/a2/73/27/a273272de522954c49da2fab2e90a710.jpg"
+                        alt="Man's Search For Meaning book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">Man's Search For Meaning</h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Viktore Frankl
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹400
+                    </p>
+
+                </div>
+
+
+                <!-- Book 3 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/78/58/f1/7858f102c77f4e42f93fa2fc705989d5.jpg"
+                        alt="The God Of Small Things book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">The God Of Small Things</h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Arundhati Roy
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹350
+                    </p>
+
+                </div>
+
+
+                <!-- Book 4 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/61/f0/26/61f0260183bf2b4361fef03ab6e15a9a.jpg"
+                        alt="Einstein: His Life and Universe book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">Einstein: His Life and Universe</h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Walter Isaacson
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹399
+                    </p>
+
+                </div>
+
+
+                <!-- Book 5 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/1200x/9b/aa/5f/9baa5f4ce93ae46fa44f12dfa219c75c.jpg"
+                        alt="War and Peace book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        War and Peace
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Leo Tolstoy
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹450
+                    </p>
+
+                </div>
+
+
+                <!-- Book 6 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://i.pinimg.com/736x/0e/4a/3b/0e4a3b402a182777a4b3420efbf64be3.jpg"
+                        alt="A Brief History of Time book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        A Brief History of Time
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Stephen Hawking
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹420
+                    </p>
+                    </div>
+
+
+                <!-- Book 7 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://covers.openlibrary.org/b/isbn/9780141439600-L.jpg"
+                        alt="1984 book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        1984
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        George Orwell 
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹330
+                    </p>
+
+                </div>
+
+
+                <!-- Book 8 -->
+
+                <div class="book-card bg-white p-5 rounded-xl">
+
+                    <img
+                        src="https://covers.openlibrary.org/b/isbn/9780307387899-L.jpg"
+                        alt="The Road book cover"
+                        class="w-full h-64 object-contain">
+
+                    <h3 class="text-xl font-bold mt-5">
+                        The Road
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Cormac McCarthy
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹375
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="bg-[#2E211B] text-white py-10 px-6">
+
+        <div class="max-w-7xl mx-auto">
+
+            <div class="grid md:grid-cols-3 gap-10 mb-10">
+
+                <!-- Footer Logo -->
+
+                <div>
+
+                    <h2 class="text-2xl font-bold mb-4">
+                        Book<span class="text-[#D9B99B]">Haven.</span>
+                    </h2>
+
+                    <p class="text-gray-400 text-sm leading-7">
+                        A little place for big imaginations.
+                        Discover your next favourite book with us.
+                    </p>
+
+                </div>
+
+
+                <!-- Quick Links -->
+
+                <div>
+
+                    <h3 class="text-xl font-bold mb-4">
+                        Quick Links
+                    </h3>
+
+                    <div class="flex flex-col gap-3 text-gray-400 text-sm">
+
+                        <a href="index.html" class="hover:text-white">Home</a>
+
+                        <a href="about.html" class="hover:text-white">About</a>
+
+                        <a href="books.html" class="hover:text-white">Books</a>
+
+                        <a href="contact.html" class="hover:text-white">Contact</a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Social Media -->
+
+                <div>
+
+                    <h3 class="text-xl font-bold mb-4">
+                        Follow Us
+                    </h3>
+
+                    <div class="flex gap-5 text-gray-400 text-sm">
+<a href="#" class="hover:text-white">Instagram</a>
+
+                        <a href="#" class="hover:text-white">Facebook</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <hr class="border-gray-600">
+
+            <p class="text-center text-gray-400 text-sm mt-7">
+                © 2026 Book Haven. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- MINIMAL JAVASCRIPT -->
+
+    <script>
+
+        const menuBtn = document.getElementById("menuBtn");
+
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuBtn.addEventListener("click", function() {
+
+            mobileMenu.classList.toggle("hidden");
+
+        });
+
+    </script>
+
+
+</body>
+</html>

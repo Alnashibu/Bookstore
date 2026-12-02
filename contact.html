@@ -1,0 +1,533 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | Book Haven</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #F8F3E9;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        input, textarea {
+            outline: none;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #B58A60;
+        }
+
+    </style>
+
+</head>
+
+
+<body class="text-[#4B3025]">
+
+
+    <!-- NAVBAR -->
+
+    <nav class="bg-white shadow-sm">
+
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+            <!-- Logo -->
+            <a href="index.html" class="text-2xl font-bold font-serif">
+                Book<span class="text-[#B58A60]">Haven.</span>
+            </a>
+
+
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+
+                <a href="index.html" class="hover:text-[#B58A60]">
+                    Home
+                </a>
+
+                <a href="about.html" class="hover:text-[#B58A60]">
+                    About
+                </a>
+
+                <a href="books.html" class="hover:text-[#B58A60]">
+                    Books
+                </a>
+
+                <a href="contact.html" class="text-[#B58A60]">
+                    Contact
+                </a>
+
+                <a href="books.html"
+                    class="bg-[#4B3025] text-white px-5 py-3 rounded-full hover:bg-[#B58A60] transition">
+                    Explore Books
+                </a>
+
+            </div>
+
+
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn" class="md:hidden text-2xl"
+                aria-label="Toggle navigation">
+                ☰
+            </button>
+
+        </div>
+
+
+        <!-- Mobile Navigation -->
+        <div id="mobileMenu"
+            class="hidden md:hidden bg-white px-6 pb-5 space-y-4">
+
+            <a href="index.html" class="block">Home</a>
+
+            <a href="about.html" class="block">About</a>
+
+            <a href="books.html" class="block">Books</a>
+
+            <a href="contact.html" class="block text-[#B58A60]">Contact</a>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- PAGE HEADING -->
+
+    <section class="bg-[#4B3025] text-white py-20 px-6 text-center">
+
+        <p class="text-[#D9B99B] uppercase tracking-[3px] text-sm mb-4">
+            We'd Love to Hear From You
+        </p>
+
+        <h1 class="text-4xl md:text-6xl font-bold mb-5">
+            Get in Touch
+        </h1>
+
+        <p class="text-gray-300 max-w-2xl mx-auto leading-8">
+            Have a question, suggestion, or just want to say hello?
+            We'd be happy to hear from you.
+        </p>
+
+    </section>
+
+
+
+    <!-- CONTACT FORM AND INFORMATION -->
+
+    <section class="max-w-7xl mx-auto px-6 py-20">
+
+        <div class="grid lg:grid-cols-2 gap-12">
+
+
+            <!-- CONTACT FORM -->
+
+            <div class="bg-white p-8 md:p-10 rounded-2xl shadow-sm">
+
+                <p class="text-[#B58A60] uppercase tracking-[3px] text-sm mb-3">
+                    Send Us a Message
+                </p>
+
+                <h2 class="text-3xl font-bold mb-8">
+                    Contact Us
+                </h2>
+
+
+                <form id="contactForm">
+
+                    <!-- Name -->
+                    <div class="mb-6">
+
+                        <label class="block text-sm font-medium mb-2"
+                            for="name">
+                            Your Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your name"
+                            required
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3">
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="mb-6">
+
+                        <label class="block text-sm font-medium mb-2"
+                            for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            required
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3">
+
+                    </div>
+
+
+                    <!-- Subject -->
+                    <div class="mb-6">
+
+                        <label class="block text-sm font-medium mb-2"
+                            for="subject">
+                            Subject
+                        </label>
+
+                        <input
+                            type="text"
+                            id="subject"
+                            placeholder="Enter subject"
+                            required
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3">
+
+                    </div>
+
+
+                    <!-- Message -->
+                    <div class="mb-6">
+
+                        <label class="block text-sm font-medium mb-2"
+                            for="message">
+                            Your Message
+                        </label>
+
+                        <textarea
+                            id="message"
+                            rows="5"
+                            placeholder="Write your message here..."
+                            required
+                            class="w-full border border-gray-300 rounded-lg px-4 py-3 resize-none"></textarea>
+
+                    </div>
+
+
+                    <!-- Submit Button -->
+                    <button
+                        type="submit"
+                        class="w-full bg-[#4B3025] text-white py-4 rounded-lg hover:bg-[#B58A60] transition">
+
+                        Send Message →
+
+                    </button>
+
+                    <p id="formMessage"
+                        class="text-center text-sm mt-4"
+                        aria-live="polite">
+                    </p>
+
+                </form>
+
+            </div>
+
+
+
+            <!-- CONTACT INFORMATION -->
+
+            <div>
+
+                <p class="text-[#B58A60] uppercase tracking-[3px] text-sm mb-3">
+                    Contact Information
+                </p>
+
+                <h2 class="text-3xl font-bold mb-6">
+                    We'd Love to Connect
+                </h2>
+
+                <p class="text-gray-600 leading-8 mb-10">
+                    Whether you need help finding a book or have
+                    any questions about our bookstore, feel free
+                    to reach out. Our team is always happy to help.
+                </p>
+
+
+                <!-- Email -->
+                <div class="flex gap-5 items-start mb-8">
+
+                    <div class="bg-white p-4 rounded-xl text-2xl">
+                        ✉️
+                    </div>
+
+                    <div>
+
+                        <h3 class="text-xl font-bold mb-2">
+                            Email Address
+                        </h3>
+
+                        <p class="text-gray-500 text-sm">
+                            hello@bookhaven.com
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Phone -->
+                <div class="flex gap-5 items-start mb-8">
+
+                    <div class="bg-white p-4 rounded-xl text-2xl">
+                        📞
+                    </div>
+
+                    <div>
+
+                        <h3 class="text-xl font-bold mb-2">
+                            Phone Number
+                        </h3>
+
+                        <p class="text-gray-500 text-sm">
+                            +91 98765 43210
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Address -->
+                <div class="flex gap-5 items-start mb-10">
+
+                    <div class="bg-white p-4 rounded-xl text-2xl">
+                        📍
+                    </div>
+
+                    <div>
+
+                        <h3 class="text-xl font-bold mb-2">
+                            Our Address
+                        </h3>
+
+                        <p class="text-gray-500 text-sm leading-7">
+                            Book Haven Bookstore,<br>
+                            MG Road, Kochi,<br>
+                            Kerala, India.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- BUSINESS HOURS -->
+
+                <div class="bg-[#4B3025] text-white p-8 rounded-2xl">
+
+                    <h2 class="text-2xl font-bold mb-6">
+                        Business Hours
+                    </h2>
+
+
+                    <div class="flex justify-between gap-4 mb-5 text-sm">
+
+                        <span class="text-gray-300">
+                            Monday - Friday
+                        </span>
+
+                        <span>
+                            9:00 AM - 8:00 PM
+                        </span>
+
+                    </div>
+
+
+                    <div class="flex justify-between gap-4 mb-5 text-sm">
+
+                        <span class="text-gray-300">
+                            Saturday
+                        </span>
+
+                        <span>
+                            10:00 AM - 9:00 PM
+                        </span>
+
+                    </div>
+
+
+                    <div class="flex justify-between gap-4 text-sm">
+
+                        <span class="text-gray-300">
+                            Sunday
+                        </span>
+
+                        <span class="text-[#D9B99B]">
+                            10:00 AM - 5:00 PM
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer class="bg-[#2E211B] text-white py-10 px-6">
+
+        <div class="max-w-7xl mx-auto">
+
+            <div class="grid md:grid-cols-3 gap-10 mb-10">
+
+
+                <!-- Footer Logo -->
+
+                <div>
+
+                    <h2 class="text-2xl font-bold mb-4">
+                        Book<span class="text-[#D9B99B]">Haven.</span>
+                    </h2>
+
+                    <p class="text-gray-400 text-sm leading-7">
+                        A little place for big imaginations.
+                        Discover your next favourite book with us.
+                    </p>
+
+                </div>
+
+
+
+                <!-- Quick Links -->
+
+                <div>
+
+                    <h3 class="text-xl font-bold mb-4">
+                        Quick Links
+                    </h3>
+
+                    <div class="flex flex-col gap-3 text-gray-400 text-sm">
+
+                        <a href="index.html" class="hover:text-white">
+                            Home
+                        </a>
+
+                        <a href="about.html" class="hover:text-white">
+                            About
+                        </a>
+
+                        <a href="books.html" class="hover:text-white">
+                            Books
+                        </a>
+
+                        <a href="contact.html" class="hover:text-white">
+                            Contact
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Social Media -->
+
+                <div>
+
+                    <h3 class="text-xl font-bold mb-4">
+                        Follow Us
+                    </h3>
+
+                    <div class="flex gap-5 text-gray-400 text-sm">
+
+                        <a href="#" class="hover:text-white">
+                            Instagram
+                        </a>
+
+                        <a href="#" class="hover:text-white">
+                            Facebook
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <hr class="border-gray-600">
+
+
+            <p class="text-center text-gray-400 text-sm mt-7">
+                © 2026 Book Haven. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- MINIMAL JAVASCRIPT -->
+
+    <script>
+
+        // Mobile Navigation
+
+        const menuBtn = document.getElementById("menuBtn");
+
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuBtn.addEventListener("click", function() {
+
+            mobileMenu.classList.toggle("hidden");
+
+        });
+
+
+        // Contact Form
+
+        const contactForm = document.getElementById("contactForm");
+
+        const formMessage = document.getElementById("formMessage");
+
+        contactForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            formMessage.innerText =
+                "Thank you! Your message has been received.";
+
+            formMessage.classList.add("text-green-600");
+
+            contactForm.reset();
+
+        });
+
+    </script>
+
+
+</body>
+</html>

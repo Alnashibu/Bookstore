@@ -1,0 +1,447 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Haven | Online Bookstore</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./style.css" >
+</head>
+
+<body class="text-[#4B3025]">
+
+    <!-- NAVBAR -->
+
+    <nav class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+            <!-- Logo -->
+            <a href="#" class="text-2xl font-bold font-serif">
+                Book<span class="text-[#B58A60]">Haven.</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <div id="navLinks"
+                class="hidden md:flex items-center gap-8 text-sm font-medium">
+
+                <a href="#" class="hover:text-[#B58A60]">Home</a>
+                <a href="about.html" class="hover:text-[#B58A60]">About</a>
+                <a href="books.html" class="hover:text-[#B58A60]">Books</a>
+                <a href="contact.html" class="hover:text-[#B58A60]">Contact</a>
+
+                <a href="#featured"
+                   class="bg-[#4B3025] text-white px-5 py-3 rounded-full hover:bg-[#B58A60] transition">
+                    Explore Books
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn"
+                class="md:hidden text-2xl"
+                aria-label="Toggle navigation">
+                ☰
+            </button>
+
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div id="mobileMenu"
+            class="hidden md:hidden bg-white px-6 pb-5 space-y-4">
+
+            <a href="#" class="block">Home</a>
+            <a href="about.html" class="block">About</a>
+            <a href="books.html" class="block">Books</a>
+            <a href="contact.html" class="block">Contact</a>
+
+            <a href="#featured" class="block text-[#B58A60]">
+                Explore Books
+            </a>
+
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="max-w-7xl mx-auto px-6 py-16 md:py-24">
+
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+
+            <!-- Hero Text -->
+            <div>
+
+                <p class="text-[#B58A60] uppercase tracking-[3px] text-sm mb-5">
+                    Welcome to Book Haven
+                </p>
+
+                <h1 class="text-5xl md:text-6xl font-bold leading-tight mb-6">
+                    Discover Your Next
+                    <span class="text-[#B58A60] italic">
+                        Great Read.
+                    </span>
+                </h1>
+
+                <p class="text-gray-600 leading-8 mb-8">
+                    Step into a world of imagination, knowledge and
+                    inspiration. Find your favourite books and let
+                    every page take you somewhere new.
+                </p>
+
+                <a href="#featured"
+                    class="inline-block bg-[#4B3025] text-white px-8 py-4 rounded-full hover:bg-[#B58A60] transition">
+                    Shop Now →
+                </a>
+
+            </div>
+
+            <!-- Hero Image -->
+            <div>
+                <img
+                    src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=900"
+                    alt="Beautiful collection of books"
+                    class="w-full h-[350px] md:h-[450px] object-cover rounded-2xl shadow-xl">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED BOOKS -->
+
+    <section id="featured" class="bg-white py-20 px-6">
+
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-14">
+
+                <p class="text-[#B58A60] uppercase tracking-[3px] text-sm mb-3">
+                    Our Collection
+                </p>
+
+                <h2 class="text-4xl font-bold mb-4">
+                    Featured Books
+                </h2>
+
+                <p class="text-gray-500">
+                    Explore some of our favourite picks for you.
+                </p>
+
+            </div>
+
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <!-- Book 1 -->
+                <div class="book-card text-center">
+
+                    <div class="book-cover bg-[#D9B99B] h-64 rounded-xl flex items-center justify-center p-6 shadow-md">
+                        <div class="border border-white p-5 w-full h-full flex flex-col justify-center">
+                            <h3 class="text-2xl text-[#4B3025] font-bold">
+                                The Silent Patient
+                            </h3>
+                            <p class="text-xs mt-4">ALEX MICHAELIDES</p>
+                        </div>
+                    </div>
+
+                    <h3 class="text-xl font-bold mt-5">
+                        The Silent Patient
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Alex Michaelides
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹399
+                    </p>
+
+                </div>
+
+
+                <!-- Book 2 -->
+                <div class="book-card text-center">
+
+                    <div class="book-cover bg-[#A8B6A0] h-64 rounded-xl flex items-center justify-center p-6 shadow-md">
+                        <div class="border border-white p-5 w-full h-full flex flex-col justify-center">
+                            <h3 class="text-3xl text-[#354635] font-bold">
+                                Atomic Habits
+                            </h3>
+                            <p class="text-xs mt-4">JAMES CLEAR</p>
+                        </div>
+                    </div>
+
+                    <h3 class="text-xl font-bold mt-5">
+                        Atomic Habits
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        James Clear
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹450
+                    </p>
+
+                </div>
+
+
+                <!-- Book 3 -->
+                <div class="book-card text-center">
+
+                    <div class="book-cover bg-[#D4A373] h-64 rounded-xl flex items-center justify-center p-6 shadow-md">
+                        <div class="border border-white p-5 w-full h-full flex flex-col justify-center">
+                            <h3 class="text-3xl text-[#573A27] font-bold">
+                                Ikigai
+                            </h3>
+                            <p class="text-xs mt-4">HÉCTOR GARCÍA</p>
+                        </div>
+                    </div>
+
+                    <h3 class="text-xl font-bold mt-5">
+                        Ikigai
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Héctor García
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹299
+                    </p>
+
+                </div>
+
+
+                <!-- Book 4 -->
+                <div class="book-card text-center">
+
+                    <div class="book-cover bg-[#B7A3C8] h-64 rounded-xl flex items-center justify-center p-6 shadow-md">
+                        <div class="border border-white p-5 w-full h-full flex flex-col justify-center">
+                            <h3 class="text-3xl text-[#45334E] font-bold">
+                                The Alchemist
+                            </h3>
+                            <p class="text-xs mt-4">PAULO COELHO</p>
+                        </div>
+                    </div>
+
+                    <h3 class="text-xl font-bold mt-5">
+                        The Alchemist
+                    </h3>
+
+                    <p class="text-gray-500 text-sm mt-2">
+                        Paulo Coelho
+                    </p>
+
+                    <p class="text-[#B58A60] font-semibold mt-3">
+                        ₹350
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOK CATEGORIES -->
+
+    <section class="py-20 px-6">
+
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-12">
+
+                <p class="text-[#B58A60] uppercase tracking-[3px] text-sm mb-3">
+                    Explore
+                </p>
+
+                <h2 class="text-4xl font-bold">
+                    Browse Categories
+                </h2>
+
+            </div>
+
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+
+                <div class="bg-white p-8 rounded-xl text-center hover:shadow-lg transition">
+                    <div class="text-4xl mb-4">📖</div>
+                    <h3 class="text-xl font-bold">Fiction</h3>
+                    <p class="text-gray-500 text-sm mt-2">
+                        Stories and imagination
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl text-center hover:shadow-lg transition">
+                    <div class="text-4xl mb-4">🌍</div>
+                    <h3 class="text-xl font-bold">Non-Fiction</h3>
+                    <p class="text-gray-500 text-sm mt-2">
+                        Real stories and knowledge
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl text-center hover:shadow-lg transition">
+                    <div class="text-4xl mb-4">🔬</div>
+                    <h3 class="text-xl font-bold">Science</h3>
+                    <p class="text-gray-500 text-sm mt-2">
+                        Explore new discoveries
+                    </p>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl text-center hover:shadow-lg transition">
+                    <div class="text-4xl mb-4">💻</div>
+                    <h3 class="text-xl font-bold">Technology</h3>
+                    <p class="text-gray-500 text-sm mt-2">
+                        Learn and innovate
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+
+    <section class="bg-[#4B3025] text-white py-20 px-6">
+
+        <div class="max-w-7xl mx-auto">
+
+            <div class="text-center mb-14">
+
+                <p class="text-[#D9B99B] uppercase tracking-[3px] text-sm mb-3">
+                    The Book Haven Experience
+                </p>
+
+                <h2 class="text-4xl font-bold">
+                    Why Choose Us?
+                </h2>
+
+            </div>
+
+
+            <div class="grid md:grid-cols-3 gap-10 text-center">
+
+                <div>
+                    <div class="text-4xl mb-5">📚</div>
+                    <h3 class="text-2xl mb-3">Wide Collection</h3>
+                    <p class="text-gray-300 text-sm leading-7">
+                        Discover books from different genres and
+                        explore a world of knowledge.
+                    </p>
+                </div>
+
+                <div>
+                    <div class="text-4xl mb-5">⭐</div>
+                    <h3 class="text-2xl mb-3">Quality Books</h3>
+                    <p class="text-gray-300 text-sm leading-7">
+                        We bring you carefully selected books
+                        worth reading and remembering.
+                    </p>
+                </div>
+
+                <div>
+                    <div class="text-4xl mb-5">❤️</div>
+                    <h3 class="text-2xl mb-3">For Book Lovers</h3>
+                    <p class="text-gray-300 text-sm leading-7">
+                        A welcoming place for readers to find
+                        inspiration on every page.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="bg-[#2E211B] text-white py-10 px-6">
+
+        <div class="max-w-7xl mx-auto">
+
+            <div class="grid md:grid-cols-3 gap-10 mb-10">
+
+                <div>
+                    <h2 class="text-2xl font-bold mb-4">
+                        Book<span class="text-[#D9B99B]">Haven.</span>
+                    </h2>
+
+                    <p class="text-gray-400 text-sm leading-7">
+                        A little place for big imaginations.
+                        Discover your next favourite book with us.
+                    </p>
+                </div>
+
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">
+                        Quick Links
+                    </h3>
+
+                    <div class="flex flex-col gap-3 text-gray-400 text-sm">
+                        <a href="#" class="hover:text-white">Home</a>
+                        <a href="about.html" class="hover:text-white">About</a>
+                        <a href="books.html" class="hover:text-white">Books</a>
+                        <a href="contact.html" class="hover:text-white">Contact</a>
+                    </div>
+                </div>
+
+
+                <div>
+                    <h3 class="text-xl font-bold mb-4">
+                        Follow Us
+                    </h3>
+
+                    <div class="flex gap-5 text-gray-400 text-sm">
+                        <a href="#" class="hover:text-white">Instagram</a>
+                        <a href="#" class="hover:text-white">Facebook</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="border-gray-600">
+
+            <p class="text-center text-gray-400 text-sm mt-7">
+                © 2026 Book Haven. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- MINIMAL JAVASCRIPT -->
+
+    <script>
+
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuBtn.addEventListener("click", function() {
+
+            mobileMenu.classList.toggle("hidden");
+
+        });
+
+    </script>
+
+</body>
+</html>

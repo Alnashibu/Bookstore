@@ -1,0 +1,20 @@
+   body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #F8F3E9;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .book-cover {
+            transition: transform 0.3s ease;
+        }
+
+        .book-card:hover .book-cover {
+            transform: translateY(-8px);
+        }
